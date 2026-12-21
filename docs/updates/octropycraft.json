@@ -1,21 +1,21 @@
 {
   "app": "octropycraft",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "released_at": "2026-12-21",
-  "notes": "OctropyCraft v0.2.0: reusable octropy-mesh spatial cells (64x64) + forwarding trees, instant teleport block & entity catch-up, PvP player combat, deterministic bubble entities, and automatic in-app update prompts.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.2.0",
+  "notes": "OctropyCraft v0.2.1: global world time & weather sync (sleep, /time, /weather), Nether/End/custom dimension portal & cross-dimension block fixes, and Pause Menu header overlap fix.",
+  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.2.1",
   "assets": {
     "aarch64-apple-darwin": {
-      "filename": "OctropyCraft-0.2.0-macos-arm64.dmg",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.0/OctropyCraft-0.2.0-macos-arm64.dmg",
-      "sha256": "b3c0dd5dd83ffa0036b5fcf7b3c9a77154713888983885e4eba52739586f58dc",
-      "size_bytes": 18181367
+      "filename": "OctropyCraft-0.2.1-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.1/OctropyCraft-0.2.1-macos-arm64.dmg",
+      "sha256": "5ed7b4bf4d8331990df6b35d2c0b3f19e35758195efcc2d5b829cdf8dac51d87",
+      "size_bytes": 18196313
     },
     "x86_64-pc-windows-msvc": {
-      "filename": "OctropyCraft-0.2.0-windows-x64-setup.exe",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.0/OctropyCraft-0.2.0-windows-x64-setup.exe",
-      "sha256": "7ab18cf72176021048153b1e3492f4c82402dc339f602d42ac83e75882c80d1a",
-      "size_bytes": 15814286
+      "filename": "OctropyCraft-0.2.1-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.1/OctropyCraft-0.2.1-windows-x64-setup.exe",
+      "sha256": "82d78cf1d4b77bba193d8ae864b7d9bcee7164f15f3e2bf18b3422f4aa694350",
+      "size_bytes": 15827786
     }
   }
 }
