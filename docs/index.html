@@ -3,109 +3,332 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Octropy Port — Catalog</title>
-<meta name="description" content="Open-source desktop apps and games rebuilt on Octropy's peer-to-peer social cloud.">
+<title>Octropy Port</title>
+<meta name="description" content="Open-source games and software rebuilt peer-to-peer on Octropy.">
 <style>
   :root {
-    --navy: #030b26;
+    --black: #02050c;
+    --navy-deep: #020a22;
+    --navy: #071a4f;
+    --blue: #1a5cf0;
+    --blue-hi: #2470ff;
+    --ice: #8bb8ff;
+    --white: #f4f7fc;
     --paper: #ffffff;
-    --sheet: #f3f5f8;
-    --ink: #0a0c10;
-    --ink-2: #4b505c;
-    --ink-3: #7c828f;
-    --line: #e6e8ed;
-    --signal: #2f6bff;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sheet: #f3f6fb;
+    --ink: #070b14;
+    --ink-2: #465066;
+    --ink-3: #76829b;
+    --line: #e2e8f2;
+    --sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 400 15px/1.6 var(--sans); color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
-  header {
-    background: linear-gradient(180deg, #020a22 0%, #07194b 75%, #0d2b78 100%);
-    color: #fff; padding: 48px 24px 44px;
+  body {
+    margin: 0; font: 400 15.5px/1.6 var(--sans);
+    color: var(--ink); background: var(--paper);
+    -webkit-font-smoothing: antialiased;
   }
-  .wrap { max-width: 980px; margin: 0 auto; }
-  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
-  .brand svg { width: 32px; height: 32px; }
-  .brand span { font-size: 16px; font-weight: 600; letter-spacing: -0.015em; }
-  h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 42px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
-  header p { margin: 0; max-width: 620px; color: rgba(226,236,255,0.85); font-size: 16px; }
-  main { padding: 36px 24px 64px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; margin-top: 20px; }
+
+  .hero {
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(64% 58% at 50% -10%, #010614 0%, #030e30 56%, rgba(26, 92, 240, 0.48) 82%, transparent 100%),
+      linear-gradient(180deg, #02060f 0%, #071a4f 38%, #2470ff 70%, #9bc2ff 89%, #ffffff 100%);
+    color: var(--white);
+    padding: 40px 24px 104px;
+  }
+  #hero-matrix {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 0;
+  }
+  .pixel-grid {
+    position: absolute; inset: 0; pointer-events: none; z-index: 1;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 6px 6px;
+  }
+  .wrap { position: relative; z-index: 2; max-width: 1080px; margin: 0 auto; }
+
+  nav {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    margin-bottom: 64px;
+  }
+  .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--white); text-decoration: none; }
+  .brand svg { width: 32px; height: 32px; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.25); }
+  .brand span { font-size: 16px; font-weight: 600; letter-spacing: -0.025em; }
+  .nav-links { display: flex; gap: 18px; align-items: center; font: 500 13px/1 var(--mono); }
+  .nav-links a { color: rgba(230, 240, 255, 0.85); text-decoration: none; }
+  .nav-links a:hover { color: #ffffff; }
+
+  .hero-copy { max-width: 720px; margin: 0 auto; text-align: center; }
+  .eyebrow {
+    display: inline-block; padding: 5px 10px; border-radius: 4px;
+    font: 500 11.5px/1 var(--mono); color: #dceaff;
+    background: rgba(2, 10, 34, 0.55); border: 1px solid rgba(186, 214, 255, 0.25);
+    margin-bottom: 18px;
+  }
+  h1 {
+    margin: 0 0 14px; font-size: clamp(34px, 5.2vw, 58px); font-weight: 600;
+    letter-spacing: -0.04em; line-height: 1.04; color: #ffffff;
+    text-shadow: 0 4px 28px rgba(2, 10, 34, 0.55);
+  }
+  .hero-copy p {
+    margin: 0 auto; max-width: 580px;
+    color: rgba(234, 242, 255, 0.92); font-size: 16.5px;
+    text-shadow: 0 2px 16px rgba(2, 10, 34, 0.45);
+  }
+
+  main { padding: 48px 24px 80px; background: var(--paper); }
+  .bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    flex-wrap: wrap; margin-bottom: 24px;
+  }
+  .bar h2 { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; }
+  .filter {
+    height: 32px; padding: 0 12px; border-radius: 5px;
+    border: 1px solid var(--line); background: var(--paper);
+    color: var(--ink-2); font: 500 12.5px/1 var(--mono); cursor: pointer;
+  }
+  .filter:hover { border-color: #b9c8e4; color: var(--ink); }
+  .filter.active { background: var(--ink); color: var(--white); border-color: var(--ink); }
+
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 18px;
+  }
   .card {
-    border: 1px solid var(--line); border-radius: 10px; padding: 20px; background: var(--paper);
-    display: flex; flex-direction: column; gap: 12px;
+    border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+    background: var(--paper); display: flex; flex-direction: column;
+    transition: border-color 140ms ease-out, transform 140ms ease-out;
   }
-  .top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
-  .card h2 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.015em; }
-  .badge {
-    font: 500 11px/1 var(--mono); padding: 4px 8px; border-radius: 999px;
-    background: rgba(47,107,255,0.08); color: var(--signal); border: 1px solid rgba(47,107,255,0.2);
-    white-space: nowrap;
+  .card:hover { border-color: #9cb6e8; transform: translateY(-2px); }
+  .card-banner {
+    height: 112px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(80% 90% at 50% -20%, #010614 0%, #06184a 60%, #1f68f5 100%);
+    display: flex; align-items: center; justify-content: space-between; padding: 0 20px;
+    color: var(--white);
   }
+  .card-banner .bits {
+    position: absolute; inset: 0; font: 600 12px/1.35 var(--mono);
+    color: rgba(186, 214, 255, 0.16); overflow: hidden; pointer-events: none;
+    white-space: pre; padding: 8px 10px; letter-spacing: 0.18em;
+  }
+  .card-banner svg { position: relative; z-index: 1; width: 42px; height: 42px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.28); }
+  .status-badge {
+    position: relative; z-index: 1;
+    font: 500 11px/1 var(--mono); padding: 5px 8px; border-radius: 4px;
+    background: rgba(2, 8, 26, 0.65); border: 1px solid rgba(186, 214, 255, 0.35); color: #dceaff;
+  }
+  .card-body { padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card h3 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
   .card p { margin: 0; color: var(--ink-2); font-size: 14px; }
-  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
-  .tag { font: 500 11px/1 var(--mono); padding: 4px 7px; border-radius: 5px; background: var(--sheet); color: var(--ink-2); }
-  .links { display: flex; gap: 10px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .tag {
+    font: 500 11px/1 var(--mono); padding: 4px 7px; border-radius: 4px;
+    background: var(--sheet); color: var(--ink-2);
+  }
+  .links {
+    display: flex; gap: 8px; padding: 14px 20px; border-top: 1px solid var(--line);
+  }
   .btn {
-    display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 6px;
-    font: 500 13px/1 var(--sans); text-decoration: none; border: 1px solid #d0d4dc; color: var(--ink);
+    display: inline-flex; align-items: center; justify-content: center;
+    height: 34px; padding: 0 13px; border-radius: 5px;
+    font: 500 13px/1 var(--sans); text-decoration: none;
+    border: 1px solid #cdd6e6; color: var(--ink);
   }
   .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
   .btn:hover { opacity: 0.88; }
-  footer { border-top: 1px solid var(--line); padding: 22px 24px; color: var(--ink-3); font-size: 13px; }
+
+  footer {
+    border-top: 1px solid var(--line); background: var(--sheet);
+    padding: 24px; color: var(--ink-3); font-size: 13px;
+  }
 </style>
 </head>
 <body>
-<header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071a4f"/>
+      <stop offset=".52" stop-color="#2470ff"/>
+      <stop offset=".72" stop-color="#8bb8ff"/>
+      <stop offset="1" stop-color="#e4efff"/>
+    </linearGradient>
+    <radialGradient id="d" cx="32" cy="-36" r="70" gradientUnits="userSpaceOnUse" gradientTransform="translate(32 -36) scale(1.25 .9) translate(-32 36)">
+      <stop offset="0" stop-color="#020a22"/>
+      <stop offset=".72" stop-color="#030f34"/>
+      <stop offset=".88" stop-color="#1a5cf0" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#2470ff" stop-opacity="0"/>
+    </radialGradient>
+    <symbol id="oct" viewBox="0 0 64 64">
+      <rect width="64" height="64" fill="url(#g)"/>
+      <rect width="64" height="64" fill="url(#d)"/>
+      <g transform="rotate(-18 32 32)"><ellipse cx="32" cy="32" rx="23" ry="9.5" fill="none" stroke="#fff" stroke-width="4.4"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <canvas id="hero-matrix" aria-hidden="true"></canvas>
+  <div class="pixel-grid" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="brand">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071a4f"/><stop offset=".6" stop-color="#2470ff"/><stop offset="1" stop-color="#dceaff"/></linearGradient></defs>
-        <rect width="64" height="64" rx="14" fill="url(#g)"/>
-        <g transform="rotate(-18 32 32)"><ellipse cx="32" cy="32" rx="22" ry="9" fill="none" stroke="#fff" stroke-width="4.5"/></g>
-      </svg>
-      <span>Octropy Port</span>
+    <nav>
+      <a class="brand" href="./">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#oct"/></svg>
+        <span>Octropy Port</span>
+      </a>
+      <div class="nav-links">
+        <a href="./catalog.json">catalog.json</a>
+        <a href="https://github.com/LarsLagauw/octropy-port">GitHub</a>
+      </div>
+    </nav>
+    <div class="hero-copy">
+      <span class="eyebrow">01010101 · P2P gallery</span>
+      <h1>Games and tools, ported to Octropy.</h1>
+      <p>A public gallery of open-source desktop apps and games rebuilt around Octropy's isolated app nodes, end-to-end encryption, and social cloud.</p>
     </div>
-    <h1>Existing apps, rebuilt peer-to-peer.</h1>
-    <p>A growing catalog of open-source desktop tools and games powered by Octropy's shared machine node, end-to-end encryption, and social cloud.</p>
   </div>
 </header>
+
 <main>
   <div class="wrap">
-    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px">
-      <h2 style="margin:0;font-size:18px;font-weight:600">Catalog</h2>
-      <a href="./catalog.json" style="font:500 12.5px var(--mono);color:var(--signal);text-decoration:none">catalog.json</a>
+    <div class="bar">
+      <h2>Port gallery</h2>
+      <div class="filters" role="group" aria-label="Filter by category">
+        <button class="filter active" data-cat="all">All</button>
+        <button class="filter" data-cat="Game">Games</button>
+        <button class="filter" data-cat="Tool">Tools</button>
+      </div>
     </div>
-    <div class="grid" id="grid">Loading catalog…</div>
+    <div class="grid" id="grid">Loading catalog...</div>
   </div>
 </main>
+
 <footer>
-  <div class="wrap">Each app is open-source (MIT / Apache-2.0) and lives in its own repository. Octropy stays closed-source and is bundled into published builds.</div>
+  <div class="wrap">Each port is open-source (MIT OR Apache-2.0) in its own repository with its own isolated Octropy app ID and data folder.</div>
 </footer>
+
 <script>
-fetch('./catalog.json').then(r => r.json()).then(cat => {
+let catalogApps = [];
+let activeCat = 'all';
+
+function bitsBlock(seed) {
+  let out = '';
+  let h = 2166136261;
+  for (let i = 0; i < seed.length; i++) h = Math.imul(h ^ seed.charCodeAt(i), 16777619) >>> 0;
+  for (let r = 0; r < 6; r++) {
+    let line = '';
+    for (let c = 0; c < 36; c++) {
+      h = Math.imul(h ^ (r * 37 + c * 17), 1664525) + 1013904223 >>> 0;
+      line += ((h >>> 24) & 1) ? '1' : '0';
+    }
+    out += line + '\n';
+  }
+  return out;
+}
+
+function renderGrid() {
   const g = document.getElementById('grid');
-  g.innerHTML = cat.apps.map(app => `
+  const shown = activeCat === 'all' ? catalogApps : catalogApps.filter(a => a.category === activeCat);
+  if (!shown.length) {
+    g.innerHTML = '<div style="padding:28px;border:1px dashed #cdd6e6;border-radius:10px;color:#465066">No ports published in this category yet.</div>';
+    return;
+  }
+  g.innerHTML = shown.map(app => `
     <article class="card">
-      <div class="top">
-        <h2>${app.name}</h2>
-        <span class="badge">${app.status} · v${app.version}</span>
+      <div class="card-banner">
+        <div class="bits" aria-hidden="true">${bitsBlock(app.id)}</div>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#oct"/></svg>
+        <span class="status-badge">${app.status} · v${app.version}</span>
       </div>
-      <p>${app.summary}</p>
-      <div class="meta">
-        ${app.platforms.map(p => `<span class="tag">${p}</span>`).join('')}
-        <span class="tag">${app.license}</span>
+      <div class="card-body">
+        <h3>${app.name}</h3>
+        <p>${app.summary}</p>
+        <div class="meta">
+          <span class="tag">${app.category}</span>
+          ${app.platforms.map(p => `<span class="tag">${p}</span>`).join('')}
+          <span class="tag">${app.license}</span>
+        </div>
       </div>
       <div class="links">
         <a class="btn primary" href="${app.repo}">Repository</a>
-        <a class="btn" href="${app.update_feed}">Update Feed</a>
+        <a class="btn" href="${app.update_feed}">Update feed</a>
       </div>
     </article>
   `).join('');
+}
+
+document.querySelectorAll('.filter').forEach(btn => {
+  btn.addEventListener('click', () => {
+    activeCat = btn.dataset.cat;
+    document.querySelectorAll('.filter').forEach(b => b.classList.toggle('active', b === btn));
+    renderGrid();
+  });
+});
+
+fetch('./catalog.json').then(r => r.json()).then(cat => {
+  catalogApps = cat.apps || [];
+  renderGrid();
 }).catch(() => {
   document.getElementById('grid').textContent = 'Could not load catalog.json.';
 });
+
+/* Hero 01010101 binary matrix canvas */
+const canvas = document.getElementById('hero-matrix');
+const ctx = canvas.getContext('2d');
+const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const CELL = 22;
+let cw = 0, ch = 0, cols = 0, rows = 0, streams = [];
+function resize() {
+  const rect = canvas.parentElement.getBoundingClientRect();
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  cw = rect.width; ch = rect.height;
+  canvas.width = Math.round(cw * dpr); canvas.height = Math.round(ch * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  cols = Math.ceil(cw / CELL); rows = Math.ceil(ch / CELL);
+  streams = Array.from({ length: cols }, (_, c) => ({
+    head: Math.random() * rows,
+    speed: 1.6 + Math.random() * 3.8,
+    len: 6 + Math.floor(Math.random() * 10),
+    seed: (c * 2654435761) >>> 0,
+  }));
+}
+window.addEventListener('resize', resize);
+resize();
+let last = 0;
+function frame(ts) {
+  const dt = Math.min(0.05, last ? (ts - last) * 0.001 : 0.016);
+  last = ts;
+  const t = ts * 0.001;
+  ctx.clearRect(0, 0, cw, ch);
+  ctx.font = '600 12px ui-monospace, "SF Mono", Menlo, Consolas, monospace';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (let c = 0; c < cols; c++) {
+    const s = streams[c];
+    if (!reduced) {
+      s.head += s.speed * dt;
+      if (s.head - s.len > rows + 2) s.head = -Math.random() * 8;
+    }
+    const x = c * CELL + CELL * 0.5;
+    for (let r = Math.max(0, Math.floor(s.head - s.len)); r <= Math.min(rows - 1, Math.ceil(s.head)); r++) {
+      const d = s.head - r;
+      if (d < 0 || d > s.len) continue;
+      const y = r * CELL + CELL * 0.5;
+      const v = y / ch;
+      const tick = Math.floor(t * (reduced ? 0 : 4) + r + c);
+      const bit = (((s.seed ^ (r * 374761393) ^ (tick * 668265263)) >>> 3) & 1) ? '1' : '0';
+      const a = Math.max(0, (1 - d / s.len) * (d < 1.2 ? 0.55 : 0.25));
+      ctx.fillStyle = v > 0.78 ? `rgba(7,26,79,${a})` : `rgba(220,234,255,${a})`;
+      ctx.fillText(bit, x, y);
+    }
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
 </script>
 </body>
 </html>
