@@ -1,21 +1,21 @@
 {
   "app": "octropycraft",
-  "version": "0.2.1",
-  "released_at": "2026-12-21",
-  "notes": "OctropyCraft v0.2.1: global world time & weather sync (sleep, /time, /weather), Nether/End/custom dimension portal & cross-dimension block fixes, and Pause Menu header overlap fix.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.2.1",
+  "version": "0.2.2",
+  "released_at": "2026-12-22",
+  "notes": "OctropyCraft v0.2.2: global player presence & cross-dimension Tab/join chat, friend request & invite Inbox, live friend status with Join button, world-switch sender fix, and link-flap backoff.",
+  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.2.2",
   "assets": {
     "aarch64-apple-darwin": {
-      "filename": "OctropyCraft-0.2.1-macos-arm64.dmg",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.1/OctropyCraft-0.2.1-macos-arm64.dmg",
-      "sha256": "5ed7b4bf4d8331990df6b35d2c0b3f19e35758195efcc2d5b829cdf8dac51d87",
-      "size_bytes": 18196313
+      "filename": "OctropyCraft-0.2.2-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.2/OctropyCraft-0.2.2-macos-arm64.dmg",
+      "sha256": "9e9117514a54ca477eef010233ff9fefdeff54d1a19395bb3c2bfd4535d02e2f",
+      "size_bytes": 18320638
     },
     "x86_64-pc-windows-msvc": {
-      "filename": "OctropyCraft-0.2.1-windows-x64-setup.exe",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.1/OctropyCraft-0.2.1-windows-x64-setup.exe",
-      "sha256": "82d78cf1d4b77bba193d8ae864b7d9bcee7164f15f3e2bf18b3422f4aa694350",
-      "size_bytes": 15827786
+      "filename": "OctropyCraft-0.2.2-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.2/OctropyCraft-0.2.2-windows-x64-setup.exe",
+      "sha256": "f212f844d067758716e1c393d80387cc2171a6359498eed9b576aa9ceabad86a",
+      "size_bytes": 15958844
     }
   }
 }
