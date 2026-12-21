@@ -1,21 +1,21 @@
 {
   "app": "octropycraft",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "released_at": "2026-12-22",
-  "notes": "OctropyCraft v0.2.2: global player presence & cross-dimension Tab/join chat, friend request & invite Inbox, live friend status with Join button, world-switch sender fix, and link-flap backoff.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.2.2",
+  "notes": "OctropyCraft v0.2.3: fixes Friends/Inbox/Octropy tab rendering bug from v0.2.2, plus seamless one-click auto-updates with download progress (fixes Windows 'Error opening file for writing').",
+  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.2.3",
   "assets": {
     "aarch64-apple-darwin": {
-      "filename": "OctropyCraft-0.2.2-macos-arm64.dmg",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.2/OctropyCraft-0.2.2-macos-arm64.dmg",
-      "sha256": "9e9117514a54ca477eef010233ff9fefdeff54d1a19395bb3c2bfd4535d02e2f",
-      "size_bytes": 18320638
+      "filename": "OctropyCraft-0.2.3-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.3/OctropyCraft-0.2.3-macos-arm64.dmg",
+      "sha256": "c84a895b8bc45d4a12edbe5e23bf109381a357853cb341d529bf004eb874bb82",
+      "size_bytes": 18340165
     },
     "x86_64-pc-windows-msvc": {
-      "filename": "OctropyCraft-0.2.2-windows-x64-setup.exe",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.2/OctropyCraft-0.2.2-windows-x64-setup.exe",
-      "sha256": "f212f844d067758716e1c393d80387cc2171a6359498eed9b576aa9ceabad86a",
-      "size_bytes": 15958844
+      "filename": "OctropyCraft-0.2.3-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.3/OctropyCraft-0.2.3-windows-x64-setup.exe",
+      "sha256": "d1fd8d17c2cb64e6c4326b4d7c98ba77dfc48b35ee89b3204989fadff27f9b58",
+      "size_bytes": 15975322
     }
   }
 }
