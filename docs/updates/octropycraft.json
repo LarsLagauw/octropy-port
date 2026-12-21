@@ -1,8 +1,21 @@
 {
   "app": "octropycraft",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "released_at": "2026-12-21",
-  "notes": "Initial OctropyCraft prototype: native desktop launcher (macOS ARM64 & Windows x86_64), Anvil (.mca) CRDT puzzler, Modrinth/CurseForge manifest import, isolated Octropy app ID (com.octropy.port.octropycraft), and GitHub Pages update checker.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft/releases",
-  "assets": {}
+  "notes": "OctropyCraft v0.2.0: reusable octropy-mesh spatial cells (64x64) + forwarding trees, instant teleport block & entity catch-up, PvP player combat, deterministic bubble entities, and automatic in-app update prompts.",
+  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.2.0",
+  "assets": {
+    "aarch64-apple-darwin": {
+      "filename": "OctropyCraft-0.2.0-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.0/OctropyCraft-0.2.0-macos-arm64.dmg",
+      "sha256": "b3c0dd5dd83ffa0036b5fcf7b3c9a77154713888983885e4eba52739586f58dc",
+      "size_bytes": 18181367
+    },
+    "x86_64-pc-windows-msvc": {
+      "filename": "OctropyCraft-0.2.0-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.2.0/OctropyCraft-0.2.0-windows-x64-setup.exe",
+      "sha256": "7ab18cf72176021048153b1e3492f4c82402dc339f602d42ac83e75882c80d1a",
+      "size_bytes": 15814286
+    }
+  }
 }
