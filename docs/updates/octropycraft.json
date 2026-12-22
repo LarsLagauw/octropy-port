@@ -3,17 +3,17 @@
   "version": "0.3.0",
   "released_at": "2026-12-22",
   "notes": "New look in the launcher and the game, accept invites with one press, and many fixes for playing together. Everybody needs this version.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft/releases/tag/v0.3.0",
+  "release_url": "https://github.com/LarsLagauw/octropycraft-builds/releases/tag/v0.3.0",
   "assets": {
     "aarch64-apple-darwin": {
       "filename": "OctropyCraft-0.3.0-macos-arm64.dmg",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.3.0/OctropyCraft-0.3.0-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.3.0/OctropyCraft-0.3.0-macos-arm64.dmg",
       "sha256": "b84be2241081e96eedf8e878db3a005477dea74a2472e3293185a0b906cb7f6a",
       "size_bytes": 18868140
     },
     "x86_64-pc-windows-msvc": {
       "filename": "OctropyCraft-0.3.0-windows-x64-setup.exe",
-      "url": "https://github.com/LarsLagauw/octropycraft/releases/download/v0.3.0/OctropyCraft-0.3.0-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.3.0/OctropyCraft-0.3.0-windows-x64-setup.exe",
       "sha256": "c08e669fba5fbe3e29c0107fc8153ae4fd67f785379542e78ed3d55475405915",
       "size_bytes": 16188098
     }

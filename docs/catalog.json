@@ -1,6 +1,6 @@
 {
   "name": "Octropy Port",
-  "description": "Open-source apps and games re-architected on Octropy's peer-to-peer social cloud. Each app has its own isolated Octropy app ID, keys, and data folder.",
+  "description": "Apps and games re-architected on Octropy's peer-to-peer social cloud. Each app has its own isolated Octropy app ID, keys, and data folder.",
   "apps": [
     {
       "id": "octropycraft",
@@ -8,12 +8,12 @@
       "summary": "Minecraft Java Edition local-first desktop launcher with sparse Anvil (.mca) CRDT world syncing, Modrinth/CurseForge support, isolated friend invites, and planned proximity voice on Octropy's call ladder.",
       "category": "Game",
       "status": "prototype",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "octropy_app_id": "com.octropy.port.octropycraft",
       "data_isolation": "strict (separate keys, storage, and friend store; no cross-app bridge)",
-      "repo": "https://github.com/LarsLagauw/octropycraft",
+      "repo": "https://github.com/LarsLagauw/octropycraft-builds",
       "update_feed": "https://larslagauw.github.io/octropy-port/updates/octropycraft.json",
-      "license": "MIT OR Apache-2.0",
+      "license": "Closed source",
       "platforms": [
         "macOS ARM64",
         "Windows x86_64"
