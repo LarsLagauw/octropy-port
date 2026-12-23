@@ -5,10 +5,10 @@
     {
       "id": "octropycraft",
       "name": "OctropyCraft",
-      "summary": "Minecraft Java Edition local-first desktop launcher with sparse Anvil (.mca) CRDT world syncing, Modrinth/CurseForge support, isolated friend invites, and planned proximity voice on Octropy's call ladder.",
+      "summary": "Play Minecraft: Java Edition with friends in one world, without renting a server. One player's computer runs a real server, and somebody else's goes on with the world when they leave.",
       "category": "Game",
       "status": "prototype",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "octropy_app_id": "com.octropy.port.octropycraft",
       "data_isolation": "strict (separate keys, storage, and friend store; no cross-app bridge)",
       "repo": "https://github.com/LarsLagauw/octropycraft-builds",
@@ -16,7 +16,8 @@
       "license": "Closed source",
       "platforms": [
         "macOS ARM64",
-        "Windows x86_64"
+        "Windows x86_64",
+        "Linux x86_64"
       ]
     }
   ]

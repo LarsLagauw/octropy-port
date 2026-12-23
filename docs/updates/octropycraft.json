@@ -1,21 +1,27 @@
 {
   "app": "octropycraft",
-  "version": "0.3.0",
-  "released_at": "2026-12-22",
-  "notes": "New look in the launcher and the game, accept invites with one press, and many fixes for playing together. Everybody needs this version.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft-builds/releases/tag/v0.3.0",
+  "version": "0.4.0",
+  "released_at": "2026-12-23",
+  "notes": "A real Minecraft server on your own computers, now for Linux too. Your worlds go on when somebody leaves. Everybody needs this version to play together.",
+  "release_url": "https://github.com/LarsLagauw/octropycraft-builds/releases/tag/v0.4.0",
   "assets": {
     "aarch64-apple-darwin": {
-      "filename": "OctropyCraft-0.3.0-macos-arm64.dmg",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.3.0/OctropyCraft-0.3.0-macos-arm64.dmg",
-      "sha256": "b84be2241081e96eedf8e878db3a005477dea74a2472e3293185a0b906cb7f6a",
-      "size_bytes": 18868140
+      "filename": "OctropyCraft-0.4.0-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.4.0/OctropyCraft-0.4.0-macos-arm64.dmg",
+      "sha256": "3fd74500888b7d2add7c2501f2d85833592e5294681f89585be5ecda924f5421",
+      "size_bytes": 18590565
     },
     "x86_64-pc-windows-msvc": {
-      "filename": "OctropyCraft-0.3.0-windows-x64-setup.exe",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.3.0/OctropyCraft-0.3.0-windows-x64-setup.exe",
-      "sha256": "c08e669fba5fbe3e29c0107fc8153ae4fd67f785379542e78ed3d55475405915",
-      "size_bytes": 16188098
+      "filename": "OctropyCraft-0.4.0-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.4.0/OctropyCraft-0.4.0-windows-x64-setup.exe",
+      "sha256": "15dac7f5ce00233f87c9a49005810be566cb28daa35bb45fda353392c0fb4ccd",
+      "size_bytes": 16861091
+    },
+    "x86_64-unknown-linux-gnu": {
+      "filename": "OctropyCraft-0.4.0-linux-x86_64.AppImage",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.4.0/OctropyCraft-0.4.0-linux-x86_64.AppImage",
+      "sha256": "9b81945b46f3eb904d75312a8244fd3671b2c7fffd21ce857faa71febfb28399",
+      "size_bytes": 119192056
     }
   }
 }
