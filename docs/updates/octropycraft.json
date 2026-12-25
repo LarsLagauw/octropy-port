@@ -1,27 +1,27 @@
 {
   "app": "octropycraft",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "released_at": "2026-12-25",
-  "notes": "The game starts again on computers where another launcher wrote its files. Friend requests arrive when you also have another app with Octropy, like Neptunion. Plays together with 0.5.0 and 0.5.1.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft-builds/releases/tag/v0.5.2",
+  "notes": "Windows: friends could not find you when an older Octropy was there already, for example from Neptunion. Now OctropyCraft brings its own up to date. Plays together with 0.5.0, 0.5.1 and 0.5.2.",
+  "release_url": "https://github.com/LarsLagauw/octropycraft-builds/releases/tag/v0.5.3",
   "assets": {
     "aarch64-apple-darwin": {
-      "filename": "OctropyCraft-0.5.2-macos-arm64.dmg",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.2/OctropyCraft-0.5.2-macos-arm64.dmg",
-      "sha256": "ef057e81c3d083941ea5f0a8c7a4f182a6a1a9906e154cce9e19e3132b8a8753",
-      "size_bytes": 20433961
+      "filename": "OctropyCraft-0.5.3-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.3/OctropyCraft-0.5.3-macos-arm64.dmg",
+      "sha256": "aa67f14c25b5810a36c15923e3445aa1d3eb310d574e2b25930b7f3cda2fa3e4",
+      "size_bytes": 20421828
     },
     "x86_64-pc-windows-msvc": {
-      "filename": "OctropyCraft-0.5.2-windows-x64-setup.exe",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.2/OctropyCraft-0.5.2-windows-x64-setup.exe",
-      "sha256": "641d3930c0f4294e186a73ec06cf98f7b43ff1dafffde3f808c7cf5733ad18c0",
-      "size_bytes": 18696091
+      "filename": "OctropyCraft-0.5.3-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.3/OctropyCraft-0.5.3-windows-x64-setup.exe",
+      "sha256": "3520f072b5b220db212d0f6655e706af6af177668a733a5dcc8b7173744330dc",
+      "size_bytes": 18677129
     },
     "x86_64-unknown-linux-gnu": {
-      "filename": "OctropyCraft-0.5.2-linux-x86_64.AppImage",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.2/OctropyCraft-0.5.2-linux-x86_64.AppImage",
-      "sha256": "069e49f28ddb86db236bc5ee3a5a911853ef7fdc846eb7988ca8ec009d8726ba",
-      "size_bytes": 120904184
+      "filename": "OctropyCraft-0.5.3-linux-x86_64.AppImage",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.3/OctropyCraft-0.5.3-linux-x86_64.AppImage",
+      "sha256": "4875d585ba953c6d14d34899f99508e82de1804c6cd07ec171a33c6c92b25b69",
+      "size_bytes": 120936952
     }
   }
 }

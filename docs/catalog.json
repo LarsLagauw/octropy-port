@@ -8,7 +8,7 @@
       "summary": "Play Minecraft: Java Edition with friends in one world. Nobody runs a server: everybody's own computer does a part of it, and the world goes on when somebody leaves.",
       "category": "Game",
       "status": "prototype",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "octropy_app_id": "com.octropy.port.octropycraft",
       "data_isolation": "strict (separate keys, storage, and friend store; no cross-app bridge)",
       "repo": "https://github.com/LarsLagauw/octropycraft-builds",
