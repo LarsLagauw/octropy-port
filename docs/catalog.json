@@ -5,10 +5,10 @@
     {
       "id": "octropycraft",
       "name": "OctropyCraft",
-      "summary": "Play Minecraft: Java Edition with friends in one world, without renting a server. One player's computer runs a real server, and somebody else's goes on with the world when they leave.",
+      "summary": "Play Minecraft: Java Edition with friends in one world. Nobody runs a server: everybody's own computer does a part of it, and the world goes on when somebody leaves.",
       "category": "Game",
       "status": "prototype",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "octropy_app_id": "com.octropy.port.octropycraft",
       "data_isolation": "strict (separate keys, storage, and friend store; no cross-app bridge)",
       "repo": "https://github.com/LarsLagauw/octropycraft-builds",
