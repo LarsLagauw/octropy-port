@@ -1,27 +1,27 @@
 {
   "app": "octropycraft",
-  "version": "0.5.4",
-  "released_at": "2026-12-25",
-  "notes": "Playing with friends gets smoother: your own computer takes over while you play, also with less memory, and the Java it needs comes by itself. Plays together with 0.5.0 to 0.5.3.",
-  "release_url": "https://github.com/LarsLagauw/octropycraft-builds/releases/tag/v0.5.4",
+  "version": "0.5.6",
+  "released_at": "2026-12-26",
+  "notes": "Playing far apart or on a slow connection works: no more freezing, and blocks give their items. Share a singleplayer world from inside the game. Everybody has to update: 0.5.6 does not play together with older versions.",
+  "release_url": "https://github.com/LarsLagauw/octropycraft-builds/releases/tag/v0.5.6",
   "assets": {
     "aarch64-apple-darwin": {
-      "filename": "OctropyCraft-0.5.4-macos-arm64.dmg",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.4/OctropyCraft-0.5.4-macos-arm64.dmg",
-      "sha256": "74b04a061357a9110953153969f779616480b9902778f13b0675a3ba9d6cfe71",
-      "size_bytes": 20464899
+      "filename": "OctropyCraft-0.5.6-macos-arm64.dmg",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.6/OctropyCraft-0.5.6-macos-arm64.dmg",
+      "sha256": "7458ce0330170f801a37cd81a22100f263327b280c31bbe0b3258af1ab920a21",
+      "size_bytes": 20574997
     },
     "x86_64-pc-windows-msvc": {
-      "filename": "OctropyCraft-0.5.4-windows-x64-setup.exe",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.4/OctropyCraft-0.5.4-windows-x64-setup.exe",
-      "sha256": "c7f80d7c4e4ce0587855256d82ec2415fbd81474d4cd2704ee63bc6c2849bf10",
-      "size_bytes": 18721167
+      "filename": "OctropyCraft-0.5.6-windows-x64-setup.exe",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.6/OctropyCraft-0.5.6-windows-x64-setup.exe",
+      "sha256": "2a44eaed1fa741eb38904cc77faa9526167f0492dd2938c47d677024eb2a0b43",
+      "size_bytes": 18848093
     },
     "x86_64-unknown-linux-gnu": {
-      "filename": "OctropyCraft-0.5.4-linux-x86_64.AppImage",
-      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.4/OctropyCraft-0.5.4-linux-x86_64.AppImage",
-      "sha256": "d17f8630a47e0e200888feda6477195a875ea0da0b609f6cfa679e6613418413",
-      "size_bytes": 120949240
+      "filename": "OctropyCraft-0.5.6-linux-x86_64.AppImage",
+      "url": "https://github.com/LarsLagauw/octropycraft-builds/releases/download/v0.5.6/OctropyCraft-0.5.6-linux-x86_64.AppImage",
+      "sha256": "0cf14a9c2ef593e2335b19b4b098b213fdc450fa8f1deab36c4747c3c10e805c",
+      "size_bytes": 121072120
     }
   }
 }
